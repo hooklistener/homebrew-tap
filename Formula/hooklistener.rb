@@ -4,25 +4,25 @@
 class Hooklistener < Formula
   desc "CLI tool for webhook inspection and local tunnel exposure"
   homepage "https://github.com/hooklistener/hooklistener-cli"
-  version "1.15.0"
+  version "1.15.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/hooklistener/hooklistener-cli/releases/download/v#{version}/hooklistener-aarch64-apple-darwin.tar.gz"
-      sha256 "2b7d055bb292093964cb37dab2fce2de51d0c5677ec8c1973535ccc645844d09"
+      sha256 "64082e9e2ee6c0a08a2f19de078af50b2a74e92a9ca5444af9b4d756197410db"
     end
 
     on_intel do
       url "https://github.com/hooklistener/hooklistener-cli/releases/download/v#{version}/hooklistener-x86_64-apple-darwin.tar.gz"
-      sha256 "43cd290edf8f52b372d66f7efa0a2484bbdab3a73dc90211e58696c1e54c673c"
+      sha256 "b00cd5cc1aa8bf9aed0f53bdb045eed9d687d84fea7375a67eeed03fc32b2706"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/hooklistener/hooklistener-cli/releases/download/v#{version}/hooklistener-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "23ab1ec5d0d5a1da29d3994a4cc9b15340b6b5bb4886be14266d1f64ef0ba79c"
+      sha256 "5fcde9d3948e622f7569c356457d25bf5e33e97b18235b5cc21b18b1cf3bbc53"
     end
   end
 
